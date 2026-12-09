@@ -122,7 +122,7 @@
                 <tr>
                     <td style="background:#f8f9fc; border:1px solid #e5e7f0; border-top:none; border-radius:0 0 14px 14px; padding: 20px 36px; text-align:center;">
                         <p style="font-size:11px; color:#9ca3af; margin:0; line-height:1.7;">
-                            📍 Jl. Palakali No.71, RT.04/RW.05, Kukusan, Kecamatan Beji, Kota Depok, Jawa Barat 16425<br>
+                            📍 isi ini dengan alamat<br>
                             Email ini dikirim otomatis, mohon tidak membalas email ini.<br>
                             <strong style="color:#1a56e8;">Palaka Rental</strong> — Terima kasih telah mempercayai kami 🙏
                         </p>
